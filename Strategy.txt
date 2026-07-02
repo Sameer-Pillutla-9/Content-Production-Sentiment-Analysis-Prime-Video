@@ -1,0 +1,1 @@
+This project aims to predict the sentiments based on anchor topics of films, actors, genres and time series evolution of prime video production by using Imdb data, google review data, rottentomatoes etc. 
